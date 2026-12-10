@@ -1,0 +1,121 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My First Desert WebPage</title>
+</head>
+
+<body style="font-family: 'Trebuchet MS', Tahoma, Geneva, sans-serif;
+             background-color: #fff3e0;
+             margin: 20px;
+             color: #3e2723;">
+
+    <h1 style="color: #8d4b12;
+               text-align: center;
+               background-color: white;
+               padding: 15px;
+               border-radius: 15px;
+               border: solid;
+               border-color: #c2813b;
+               background-image: url(desert2.jpg);
+               background-position: center;
+               background-repeat: no-repeat;
+               background-size: cover;">
+        Welcome to the Deserts of Pakistan
+    </h1>
+
+    <hr style="border: 2px solid #c2813b;">
+
+    <p style="font-size: 18px;
+              text-align: center;
+              line-height: 1.6;">
+        This is my first webpage created using HTML. Here, I share information about the amazing deserts of Pakistan
+    </p>
+
+    <h2 style="color: #8d4b12;
+               font-family: 'Palatino', 'Palatino Linotype', 'Book Antiqua', serif;
+               font-size: 45px;
+               text-align: center;">
+        ABOUT PAKISTAN'S DESERTS
+    </h2>
+
+    <div style="background-color: #8d4b12;
+                width: 80%;
+                margin: auto;
+                padding: 20px;
+                border-radius: 10px;
+                border: solid;
+                border-color: #c2813b;
+                text-align: center;">
+
+        <img src="desert.jpg"
+             alt="Desert of Pakistan"
+             width="50%"
+             style="border: 2px solid white;
+                    border-radius: 10px;">
+
+        <p style="color: white; font-size: 17px; line-height: 1.6; text-align: left;">
+            Pakistan has several deserts in different parts of the country. The Thar Desert in Sindh
+            and the Cholistan Desert in Punjab are two of the best known. Other deserts include the
+            Kharan Desert in Balochistan, the Thal Desert in Punjab, and the Katpana Cold Desert near
+            Skardu in Gilgit-Baltistan. These deserts are home to unique wildlife, rich culture and
+            beautiful landscapes.
+        </p>
+    </div>
+
+    <h2 style="color: #8d4b12;
+               font-family: 'Palatino', 'Palatino Linotype', 'Book Antiqua', serif;
+               font-size: 45px;
+               text-align: center;">
+        DESERT DETAILS
+    </h2>
+
+    <table border="1"
+           cellpadding="10"
+           cellspacing="3"
+           style="width: 100%;
+                  border-collapse: collapse;
+                  background-color: white;
+                  text-align: center;">
+
+        <tr style="background-color: #c2813b;
+                   color: white;">
+            <th>Desert Name</th>
+            <th>Location</th>
+            <th>Type</th>
+            <th>Famous For</th>
+        </tr>
+
+        <tr style="background-color: #fff3e0;">
+            <td>Thar Desert</td>
+            <td>Sindh</td>
+            <td>Hot sandy desert</td>
+            <td>Rich culture and colourful villages</td>
+        </tr>
+
+        <tr>
+            <td>Cholistan Desert</td>
+            <td>Punjab (Bahawalpur)</td>
+            <td>Hot sandy desert</td>
+            <td>Derawar Fort and the Cholistan Jeep Rally</td>
+        </tr>
+
+        <tr style="background-color: #fff3e0;">
+            <td>Kharan Desert</td>
+            <td>Balochistan</td>
+            <td>Sandy and rocky desert</td>
+            <td>Very dry land with little rainfall</td>
+        </tr>
+
+        <tr>
+            <td>Katpana Cold Desert</td>
+            <td>Skardu, Gilgit-Baltistan</td>
+            <td>Cold desert</td>
+            <td>Sand dunes surrounded by mountains</td>
+        </tr>
+
+    </table>
+
+</body>
+</html>
+
